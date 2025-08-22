@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Daily GK/GS Quiz</title>
+	<link rel="stylesheet" href="/assets/styles.css" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header class="app-header">
+		<h1>Daily GK/GS</h1>
+		<div class="header-actions">
+			<button id="themeToggle" aria-label="Toggle theme">🌓</button>
+			<div id="authPanel">
+				<button id="openAuth">Login / Sign up</button>
+			</div>
+		</div>
+	</header>
+
+	<main class="container">
+		<section id="quizCard" class="card">
+			<h2>Today's Question</h2>
+			<div id="questionText" class="question">Loading...</div>
+			<ul id="options" class="options"></ul>
+			<button id="submitAnswer" class="primary" disabled>Submit Answer</button>
+			<div id="result" class="result" aria-live="polite"></div>
+		</section>
+
+		<section id="streakCard" class="card">
+			<h3>Your Streak</h3>
+			<div id="streakValue">0 days</div>
+		</section>
+	</main>
+
+	<div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+		<div class="modal-content">
+			<h3 id="authTitle">Welcome</h3>
+			<p>Log in or create an account to track your progress.</p>
+			<form id="authForm">
+				<input type="email" id="email" placeholder="Email" required />
+				<input type="password" id="password" placeholder="Password" minlength="6" required />
+				<div class="row">
+					<button type="submit" id="loginBtn">Login</button>
+					<button type="button" id="signupBtn" class="secondary">Sign up</button>
+				</div>
+			</form>
+			<button id="closeAuth" class="link">Close</button>
+		</div>
+	</div>
+
+	<script src="/assets/app.js" defer></script>
+</body>
+</html>
